@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lume Cosméticos: esmaltes e cuidados com as mãos de uma revendedora independente.">
+  <title>Lume Cosméticos | Esmaltes e cuidados com as mãos</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add("js");
+    setTimeout(function () {
+      if (!document.documentElement.dataset.script) {
+        document.documentElement.classList.remove("js");
+      }
+    }, 3000);
+  </script>
+  <script src="js/script.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+
+<body>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">Lume</a>
+  </header>
+
+  <main id="inicio" data-boas-vindas="Conheça as cores da estação e fale com a gente quando quiser.">
+
+    <section class="hero">
+      <div class="hero-texto reveal">
+        <h1>Esmalte que dura a semana inteira</h1>
+        <h2>Cores selecionadas e cuidado com as mãos, direto de uma revendedora independente.</h2>
+        <p>A Lume Cosméticos reúne esmaltes, hidratantes e tratamentos para quem gosta de unhas bem feitas sem complicação. Cada produto é escolhido pela cobertura, pela fixação e pelo acabamento.</p>
+        <p>O atendimento é próximo: você conta o que procura e recebe uma indicação de cor e de cuidado que combine com a sua rotina.</p>
+        <a class="botao" href="#cores">Ver as cores</a>
+      </div>
+      <img class="hero-imagem reveal" src="images/esmaltes.svg" alt="Três vidros de esmalte nas cores rosa, ameixa e laranja" width="500" height="440">
+    </section>
+
+    <section class="cores" id="cores">
+      <h2 class="reveal">Cores da estação</h2>
+      <ul class="lista-cores">
+        <li class="rosa reveal"><strong>Rosa laca</strong> Cremoso, cobre em duas camadas.</li>
+        <li class="ameixa reveal"><strong>Ameixa noturna</strong> Escuro com brilho de espelho.</li>
+        <li class="laranja reveal"><strong>Pêssego solar</strong> Leve e quente, ideal para o verão.</li>
+        <li class="menta reveal"><strong>Menta fresca</strong> Pastel suave, acabamento fosco.</li>
+      </ul>
+      <a class="botao" href="produtos.html">Ver produtos</a>
+    </section>
+
+    <section class="projeto" id="projeto">
+      <h2 class="reveal">Sobre este projeto</h2>
+      <p class="reveal">A Lume Cosméticos é uma loja fictícia criada como projeto final do Estudo Dirigido de desenvolvimento web. A finalidade é reunir em uma só aplicação a estrutura em HTML5, o visual em CSS3 com layout responsivo e o comportamento em JavaScript, incluindo o consumo de APIs públicas. Nenhuma compra ou envio é realizado de verdade.</p>
+      <p class="reveal">A inspiração vem do modelo de revenda de cosméticos de marcas como a <a href="https://www.natura.com.br" target="_blank" rel="noopener">Natura</a>, que aproxima consultoras e clientes.</p>
+
+      <h3 class="reveal">Como a loja funciona</h3>
+      <ol class="passos reveal">
+        <li>Na página de <a href="produtos.html">produtos</a>, adicione esmaltes ao carrinho e ajuste as quantidades. O carrinho fica salvo no navegador.</li>
+        <li>Escolha ver os preços em reais ou em dólar. A cotação vem da API Frankfurter.</li>
+        <li>Informe o CEP de entrega. A API ViaCEP devolve o endereço, e o site simula o valor e o prazo do frete.</li>
+        <li>Com o frete calculado, finalize a compra para ver um pedido fictício confirmado.</li>
+        <li>Para tirar dúvidas, use o formulário de contato logo abaixo: os campos são validados antes do envio simulado.</li>
+      </ol>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="contato-texto reveal">
+        <h2>Fale com a Lume</h2>
+        <p>Conte o que você procura e receba uma indicação de cor e de cuidado que combine com a sua rotina.</p>
+        <p>Esta é uma página de demonstração: a mensagem não é enviada de verdade.</p>
+      </div>
+      <div class="contato-cartao reveal">
+        <form class="form-contato" id="form-contato" novalidate>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="erro-nome">
+            <p class="erro" id="erro-nome"></p>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="erro-email">
+            <p class="erro" id="erro-email"></p>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Assunto ou mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" maxlength="300" required aria-describedby="erro-mensagem"></textarea>
+            <div class="campo-info">
+              <p class="erro" id="erro-mensagem"></p>
+              <p class="contador" id="contador-mensagem">0/300</p>
+            </div>
+          </div>
+          <button class="botao" type="submit">Enviar mensagem</button>
+        </form>
+        <noscript>
+          <p>Ative o JavaScript para enviar a mensagem.</p>
+        </noscript>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Lume Cosméticos, empresa fictícia criada para fins acadêmicos. 2026.</p>
+  </footer>
+
+</body>
+
+</html>

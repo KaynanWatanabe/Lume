@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Produtos da Lume Cosméticos: esmaltes e cuidados com as unhas.">
+  <title>Produtos | Lume Cosméticos</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add("js");
+    setTimeout(function () {
+      if (!document.documentElement.dataset.script) {
+        document.documentElement.classList.remove("js");
+      }
+    }, 3000);
+  </script>
+  <script src="js/script.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+  <script src="js/apis.js" defer></script>
+  <script src="js/carrinho.js" defer></script>
+</head>
+
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="vidro" viewBox="-60 -280 120 290">
+      <rect x="-22" y="-270" width="44" height="100" rx="10" fill="#2b0d27" />
+      <rect x="-18" y="-172" width="36" height="24" fill="#2b0d27" />
+      <rect x="-50" y="-150" width="100" height="150" rx="28" fill="currentColor" />
+      <rect x="-34" y="-130" width="10" height="100" rx="5" fill="#fff" opacity=".35" />
+    </symbol>
+  </svg>
+
+  <header class="topo">
+    <a class="marca" href="index.html">Lume</a>
+    <a class="carrinho-link" href="#carrinho">Carrinho (<span id="contador">0</span>)</a>
+  </header>
+
+  <main data-boas-vindas="Escolha suas cores, monte o carrinho e consulte o CEP para ver o frete.">
+    <section class="intro">
+      <h1>Nossos produtos</h1>
+      <p>Escolha suas cores favoritas e monte o carrinho. Esta é uma loja de demonstração: nenhuma compra é realizada de verdade.</p>
+      <div class="moeda" id="grupo-moeda" role="group" aria-label="Moeda de exibição" hidden>
+        <button type="button" class="moeda-btn ativo" data-moeda="BRL" aria-pressed="true">R$ Real</button>
+        <button type="button" class="moeda-btn" data-moeda="USD" aria-pressed="false" disabled>US$ Dólar</button>
+      </div>
+      <p class="nota" id="cotacao" role="status"></p>
+    </section>
+
+    <section class="loja">
+      <div class="grade-produtos">
+        <article class="card reveal" data-id="rosa" data-nome="Rosa laca" data-preco="14.90">
+          <div class="card-img"><svg class="frasco rosa" aria-hidden="true">
+              <use href="#vidro" />
+            </svg></div>
+          <div class="card-corpo">
+            <h3>Rosa laca</h3>
+            <p>Cremoso, cobre em duas camadas.</p>
+            <div class="card-rodape">
+              <span class="preco">R$&nbsp;14,90</span>
+              <button class="botao-add" type="button" data-add>Adicionar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-id="ameixa" data-nome="Ameixa noturna" data-preco="14.90">
+          <div class="card-img"><svg class="frasco ameixa" aria-hidden="true">
+              <use href="#vidro" />
+            </svg></div>
+          <div class="card-corpo">
+            <h3>Ameixa noturna</h3>
+            <p>Escuro com brilho de espelho.</p>
+            <div class="card-rodape">
+              <span class="preco">R$&nbsp;14,90</span>
+              <button class="botao-add" type="button" data-add>Adicionar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-id="pessego" data-nome="Pêssego solar" data-preco="16.90">
+          <div class="card-img"><svg class="frasco laranja" aria-hidden="true">
+              <use href="#vidro" />
+            </svg></div>
+          <div class="card-corpo">
+            <h3>Pêssego solar</h3>
+            <p>Leve e quente, ideal para o verão.</p>
+            <div class="card-rodape">
+              <span class="preco">R$&nbsp;16,90</span>
+              <button class="botao-add" type="button" data-add>Adicionar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-id="menta" data-nome="Menta fresca" data-preco="13.90">
+          <div class="card-img"><svg class="frasco menta" aria-hidden="true">
+              <use href="#vidro" />
+            </svg></div>
+          <div class="card-corpo">
+            <h3>Menta fresca</h3>
+            <p>Pastel suave, acabamento fosco.</p>
+            <div class="card-rodape">
+              <span class="preco">R$&nbsp;13,90</span>
+              <button class="botao-add" type="button" data-add>Adicionar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-id="base" data-nome="Base fortalecedora" data-preco="19.90">
+          <div class="card-img"><svg class="frasco base" aria-hidden="true">
+              <use href="#vidro" />
+            </svg></div>
+          <div class="card-corpo">
+            <h3>Base fortalecedora</h3>
+            <p>Protege a unha e ajuda na fixação.</p>
+            <div class="card-rodape">
+              <span class="preco">R$&nbsp;19,90</span>
+              <button class="botao-add" type="button" data-add>Adicionar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-id="topcoat" data-nome="Top coat brilho" data-preco="22.90">
+          <div class="card-img"><svg class="frasco brilho" aria-hidden="true">
+              <use href="#vidro" />
+            </svg></div>
+          <div class="card-corpo">
+            <h3>Top coat brilho</h3>
+            <p>Secagem rápida e brilho intenso.</p>
+            <div class="card-rodape">
+              <span class="preco">R$&nbsp;22,90</span>
+              <button class="botao-add" type="button" data-add>Adicionar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <aside class="carrinho" id="carrinho" aria-labelledby="titulo-carrinho">
+        <h2 id="titulo-carrinho">Seu carrinho</h2>
+        <p id="vazio">Seu carrinho está vazio.</p>
+        <ul class="itens" id="itens"></ul>
+        <form class="frete" id="form-frete" novalidate hidden>
+          <label for="cep">CEP de entrega</label>
+          <div class="frete-campo">
+            <input id="cep" name="cep" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000">
+            <button class="botao-add" type="submit">Calcular</button>
+          </div>
+          <p class="nota">O valor e o prazo do frete são uma simulação.</p>
+          <p id="frete-resultado" role="status"></p>
+          <div id="endereco"></div>
+        </form>
+        <dl class="resumo">
+          <div>
+            <dt>Subtotal</dt>
+            <dd id="subtotal">R$&nbsp;0,00</dd>
+          </div>
+          <div id="linha-frete" hidden>
+            <dt>Frete</dt>
+            <dd id="valor-frete"></dd>
+          </div>
+          <div class="total">
+            <dt>Total</dt>
+            <dd><strong id="total">R$&nbsp;0,00</strong></dd>
+          </div>
+        </dl>
+        <button class="botao" id="finalizar" type="button" disabled>Finalizar compra</button>
+        <button class="link-botao" id="limpar" type="button">Esvaziar carrinho</button>
+        <p id="aviso" role="status"></p>
+        <noscript>
+          <p>Ative o JavaScript para usar o carrinho.</p>
+        </noscript>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Lume Cosméticos, empresa fictícia criada para fins acadêmicos. 2026.</p>
+  </footer>
+
+</body>
+
+</html>
